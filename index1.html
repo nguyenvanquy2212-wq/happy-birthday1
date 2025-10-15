@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiệp Sinh Nhật 17/10 - Gửi đến Em yêu 💚</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(rgba(0, 80, 50, 0.6), rgba(0, 60, 40, 0.9)), 
+                  url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: #fff;
+      overflow-y: auto; /* Cho phép cuộn dọc */
+      text-align: center;
+      min-height: 100vh;
+      padding-bottom: 2rem;
+    }
+    h1 {
+      font-size: 2em;
+      margin: 2rem 1rem 1rem 1rem;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 1.5rem 1rem;
+      margin: 2rem auto;
+      width: 90%;
+      max-width: 600px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      word-wrap: break-word;
+    }
+    p {
+      font-size: 1em;
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+    .poem {
+      font-style: italic;
+      margin-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.4);
+      padding-top: 1rem;
+    }
+    .signature {
+      margin-top: 1.5rem;
+      font-weight: bold;
+    }
+    .falling-leaf {
+      position: fixed;
+      top: -10px;
+      animation: fall 10s linear infinite;
+      opacity: 0.8;
+      font-size: 1.5rem;
+      color: #a5ffce;
+      pointer-events: none;
+    }
+    @keyframes fall {
+      0% {transform: translateY(-10px) rotate(0deg);}
+      100% {transform: translateY(110vh) rotate(360deg);}
+    }
+    .qr {
+      margin-top: 2rem;
+    }
+
+    /* Responsive text và card */
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.5em;
+      }
+      p {
+        font-size: 0.95em;
+      }
+      .card {
+        padding: 1rem;
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2023/02/28/audio_74d1fa2b6c.mp3" type="audio/mpeg">
+  </audio>
+
+  <h1>🌸 Thiệp chúc mừng sinh nhật – 17/10 – Gửi đến Em yêu 💚</h1>
+
+  <div class="card">
+    <p>Em à,
+Hôm nay là ngày em đến với thế giới này — và là ngày anh biết ơn nhất,
+Vì có em, cuộc sống của anh trở nên trọn vẹn và ấm áp.
+Chúc em luôn xinh đẹp, bình an và hạnh phúc,
+Mọi điều tốt lành nhất sẽ đến với em — người phụ nữ anh yêu bằng cả trái tim.
+Dù thời gian có đổi thay,
+Tình yêu anh dành cho em vẫn vẹn nguyên — như ngày đầu tiên. 💞</p>
+
+    <div class="poem">
+      <p><strong>Sinh nhật của em, ngày anh thấy bình yên</strong>
+Hôm nay gió khẽ thì thầm,
+Mang hương sinh nhật, dịu ngọt, trong ngần.
+Em cười – anh thấy trời xanh,
+Mộc hương nở giữa lòng anh, dịu êm.
+Chúc em mãi đẹp như hoa,
+Tựa như tia nắng ghé qua cuộc đời.
+Có anh bên cạnh trọn đời,
+Nắm tay đi hết những lời yêu thương. 🌿</p>
+    </div>
+
+    <div class="signature">— Ck mập của vk 💚</div>
+    <div class="qr">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://mycard.love/ab37xk" alt="QR Code" />
+    </div>
+  </div>
+
+  <script>
+    const leaves = ['🍃','🌿','🍂','🍁'];
+    for (let i = 0; i < 20; i++) {
+      let leaf = document.createElement('div');
+      leaf.className = 'falling-leaf';
+      leaf.textContent = leaves[Math.floor(Math.random() * leaves.length)];
+      leaf.style.left = Math.random() * 100 + 'vw';
+      leaf.style.animationDuration = (6 + Math.random() * 5) + 's';
+      leaf.style.fontSize = (1 + Math.random() * 1.5) + 'rem';
+      document.body.appendChild(leaf);
+    }
+  </script>
+</body>
+</html>
